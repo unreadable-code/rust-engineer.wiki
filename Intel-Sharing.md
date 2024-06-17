@@ -6,7 +6,12 @@ Originally this program was created to stop a 10+ sized village from accidentall
 
 Some friends you trust more, some less, as such is life. The trust system allows you to specify
 1. a trust "level" on each of your friends. This is the number beside their name in your friends list
+
 ![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/8362e643-11fb-4b28-aa44-289068595708)
 
-2. a trust "requirement" on each of your shareable intel. These are the numbers in the "intel sharing" menu, or for points of interests in the "points of interests" menu
-![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/bc4746a6-70c5-4b68-8287-8b72a880be8f)
+2. a trust "requirement" on each of your shareable intel. These are the numbers in the "intel sharing" menu
+
+![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/28b62dc7-c509-4bfc-b652-bc6a1541c28d)
+
+Note that for points of interest, you may set a minimum trust requirement for all points of interest in the "intel sharing" menu and then set a higher trust requirement for individual points of interest. This could be used for example to share your base locations with all friends but stash locations with only a few extra trusted folks
+
