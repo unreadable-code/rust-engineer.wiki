@@ -4,7 +4,7 @@ Originally this program was created to stop a 10+ sized village from accidentall
 
 Both the sender and receiver of information must friend each other for any intel to be shared. This prevents a hostile actor from friending and spamming
 
-Once both parties has friended each other, they can be seen on the map by toggling the see friends' PoIs toggle
+Once both parties has friended each other, points of interest will be drawn on the map by enabling the "see friends' PoIs" toggle
 
 ![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/3a43bd46-dc25-4c5e-ac47-72fef18e09c1)
 
