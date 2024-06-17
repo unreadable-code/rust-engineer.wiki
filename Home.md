@@ -2,4 +2,4 @@ Rust Engineer's Workbench is a third party coordination tool for a group of up t
 
 Available to all at https://rust-engineer.unreadableco.de/workbench
 
-![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/643bc53a-9f39-44d3-a354-46b6ac417e89)
+![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/1d3c0165-800e-4551-aa09-d47cae3bae91)
