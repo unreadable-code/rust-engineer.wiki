@@ -12,7 +12,7 @@ Key features includes
 * heli destination prediction (it tells you when heli is heading towards monuments OR you specificly)
 * turret & sensor coverage visualization (never have a blind spot again)
 
-Less important features include
+Other features include
 * most responsive & accurate depiction of the game map available, beating even the official application
 * installable as a web application (no downloads, no updates, just another application for your phone / tablet)
 * progress bar styled day night cycle clock
