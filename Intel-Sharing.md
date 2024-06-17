@@ -1,6 +1,6 @@
 # Sharing is caring
 
-Originally this program was created to stop a 10+ sized village from accidentally raiding each other's alternate bases. To this end the friends system allows you to add up to 16 friends and share points of interest with them. All you need is their steam ID (see [valve wiki](https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC) for how to get it)
+Originally this program was created to stop a 10+ sized village from accidentally raiding each other's alternate bases. To this end the friends system allows you to add up to 16 friends and share points of interest with them. All you need is their steam ID (see [valve wiki](https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC) for how to get it) paste it into the "Add friend" box and press enter
 
 # Trust but verify
 
