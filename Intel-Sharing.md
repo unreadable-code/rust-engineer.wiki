@@ -2,7 +2,7 @@
 
 Originally this program was created to stop a 10+ sized village from accidentally raiding each other's alternate bases. To this end the friends system allows you to add up to 16 friends and share points of interest with them. All you need is their steam ID (see [valve wiki](https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC) for how to get it) paste it into the "Add friend" box and press enter
 
-Both the sender and receiver of information must friend each other for any intel to be shared. This is intended to prevent a hostile actor from friending and spamming
+Both the sender and receiver of information must friend each other for any intel to be shared. This prevents a hostile actor from friending and spamming
 
 # Trust but verify
 
