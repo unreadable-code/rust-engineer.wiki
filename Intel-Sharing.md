@@ -1,10 +1,15 @@
-# Sharing is caring
+Originally this program was created to stop a 10+ sized village from accidentally raiding each other's FOB/stash bases. The in game team UI can not fulfill this purpose because teams are short lived (usually forming and dissolving daily), while intel sharing must happen across the entire wipe. So to address the persistence problem, we've created a separate "friends" system that allows up to 16 individuals to share intel independent of in game systems
 
-Originally this program was created to stop a 10+ sized village from accidentally raiding each other's alternate bases. To this end the friends system allows you to add up to 16 friends and share points of interest with them. All you need is their steam ID (see [valve wiki](https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC) for how to get it) paste it into the "Add friend" box and press enter
+# Add a friend
 
-Both the sender and receiver of information must friend each other for any intel to be shared. This prevents a hostile actor from friending and spamming
+Before information may be shared, both sender and receiver must friend the other (this prevents hostile friending and spamming)
+1. both parties must find their steam IDs (see <a href="https://help.steampowered.com/en/faqs/view/2816-BE67-5B69-0FEC" target="_blank">valve wiki</a> for how to do this)
+2. paste the steam ID of your friend into the "Add friend" box and press enter
+3. if you've pasted a valid steam ID, their name will be added to your friends list
 
-Once both parties has friended each other, points of interest will be drawn on the map by enabling the "see friends' PoIs" toggle
+# Points of interest
+
+Points of interests are similar to the in game markers. They can be named and pinned to your current location. Points of interest created by you will always be visible on your map. To see PoIs created by your friends, enable the "see friends' PoIs" toggle
 
 ![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/3a43bd46-dc25-4c5e-ac47-72fef18e09c1)
 
