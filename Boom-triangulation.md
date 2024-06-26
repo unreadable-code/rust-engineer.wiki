@@ -4,4 +4,6 @@ Triangulation is a bit of practical geometry, using the known position of two po
 2. Type in team chat "boom ANGLE" (eg: "boom 129")</li>
 3. The program will check the team's exact coordinates at the time the messages are received, run its algorithm, and to produce an estimation of where it came from
 
+![image](https://github.com/unreadable-code/rust-engineer/assets/18103838/740c7d10-47ac-4538-a298-0d541a4a0fc5)
+
 IMPORTANT: triangulation is not magic. The algorithm's accuracy is contingent on where the samples are in relation to the source. The most accurate results are produced from samples collected from opposite sides of the explosion. Thus it follows, the closer the reports are to each other the less accurate the result
